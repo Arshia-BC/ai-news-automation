@@ -46,6 +46,10 @@ The first row of your sheet must contain:
 
 The workflow uses placeholder values. Never upload API keys, OAuth tokens, or private credentials to GitHub.
 
+## Workflow Preview
+
+![AI News Automation Workflow](workflow.png)
+
 ## Project Status
 
 **Functional MVP — Portfolio Project**
